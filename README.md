@@ -1,10 +1,34 @@
-# LLM Engineering - Master AI and LLMs
+# LLM Engineering - My Learning Journey
 
-## Your 8 week journey to proficiency starts today
+## AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents
 
 ![Voyage](assets/voyage.jpg)
 
 _If you're looking at this in Cursor, please right click on the filename in the Explorer on the left, and select "Open preview", to view the formatted version._
+
+## 📚 About This Repository
+
+This repository contains my personal learning journey and projects as I work through the **AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents** course. 
+
+### 🙏 Attribution
+
+This repository is forked from [Ed Donner's LLM Engineering course](https://github.com/ed-donner/llm_engineering). All course materials, guides, and foundational code are created by **Ed Donner**. I'm deeply grateful for his excellent teaching and comprehensive materials.
+
+**Original Course by:** [Ed Donner](https://www.linkedin.com/in/eddonner/)  
+**Original Repository:** https://github.com/ed-donner/llm_engineering  
+**Course Resources:** https://edwarddonner.com/2024/11/13/llm-engineering-resources/
+
+### 👨‍💻 My Work
+
+This repository includes:
+- My solutions to course exercises and challenges
+- Personal experiments and variations on course projects
+- Custom implementations and additional features
+- Notes and learnings from my journey
+
+---
+
+## Original Course Introduction
 
 I'm so happy you're joining me on this path. We'll be building immensely satisfying projects in the coming weeks. Some will be easy, some will be challenging, many will ASTOUND you! The projects build on each other so you develop deeper and deeper expertise each week. One thing's for sure: you're going to have a lot of fun along the way.
 
